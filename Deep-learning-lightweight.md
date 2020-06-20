@@ -7,6 +7,7 @@
 -----------------------------------
 * Mobilenet + Resnet (이다연)
 
+
 - Mobilenet에 Resnet의 bottleneck과 shortcut 기법을 적용하여 연산량을 줄이면서도 정확도를 크게 떨어뜨리지 않도록 하는 방향으로 개발함
 
 * Peleenet + Shufflenet (임미옥)
